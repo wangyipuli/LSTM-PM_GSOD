@@ -42,4 +42,5 @@ LE values at the GSOD sites are model estimates and not measurements.
 
 ### Contact
 
-[Wangyipu Li, richardleepupu@gmail.com]
+Wangyipu Li
+richardleepupu@gmail.com
