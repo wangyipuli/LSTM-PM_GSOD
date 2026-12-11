@@ -111,7 +111,7 @@ The code was run with Python 3.12, PyTorch 2.11, NumPy 2.5, pandas 3.1, Matplotl
 
 | Dataset | Use | Source |
 |---|---|---|
-| FLUXNET data products (ONEFlux) | Training and evaluation | FLUXNET Shuttle, downloaded on 14 November 2026 |
+| FLUXNET data products (ONEFlux) | Training and evaluation | FLUXNET Shuttle|
 | GSOD | Meteorological inputs at the weather stations | NOAA National Centers for Environmental Information |
 | MODIS MCD43A4, Collection 6.1 | NDVI, LSWI and NIRv | NASA LP DAAC, Google Earth Engine |
 | MODIS MCD12Q1, Collection 6.1 | Land cover type | NASA LP DAAC |
