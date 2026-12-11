@@ -89,7 +89,7 @@ python Figure3.py
 | 5 | Mean seasonal cycle of LE for each land cover type | Mean curves by land cover type |
 | 6 | Evaluation of *A* and *g*<sub>a</sub> | Daily value pairs, seasonal cycles and per-site medians |
 | 7 | LE at GSOD stations against observations at nearby flux towers | Daily value pairs and per-pair statistics |
-| 8 | Mean annual LE at GSOD stations and differences from GLEAM4 and PMLv2 | Per-station mean annual LE of the three datasets and per-tower observed means |
+| 8 | Mean annual LE at GSOD stations and differences from GLEAM4 and PMLv2 | Mean annual LE at all 4,895 stations (panel a), mean annual LE of the three datasets at the 4,696 stations and months they share (profile and panels b and c), and per-tower observed means |
 | 9 | Behavior of the inferred *g*<sub>s</sub> | Binned *g*<sub>s</sub> against VPD, per-site sensitivity and dry-spell curves |
 | 10 | Response of LE and *g*<sub>s</sub> to the 2012 and 2022 droughts | Per-station anomalies, monthly medians and quartiles, cropped SPEI-3 fields |
 | 11 | LE anomalies during the 2015–16 El Niño and the 2007–08 La Niña | Per-station anomalies, SPEI-12 fields and regional statistics |
@@ -149,4 +149,4 @@ If you use the code or the data, please cite
 
 ## Contact
 
-Wangyipu Li, Institute of RS and GIS, School of Earth and Space Sciences, Peking University, richardleepupu@gmail.com
+Wangyipu Li, Institute of RS and GIS, School of Earth and Space Sciences, Peking University, [email]
