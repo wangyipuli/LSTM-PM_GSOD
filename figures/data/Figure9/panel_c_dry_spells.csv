@@ -1,0 +1,71 @@
+series,group,bin_index,days_since_rain,gs_relative,n_sites
+predicted,Forests,0,0,1.0,183
+predicted,Forests,1,1,0.883012362861028,182
+predicted,Forests,2,2,0.7072820004420628,182
+predicted,Forests,3,3-4,0.6211458534991392,182
+predicted,Forests,4,5-7,0.5560563298731188,182
+predicted,Forests,5,8-14,0.49587008974735414,181
+predicted,Forests,6,15-30,0.4385810186371485,160
+predicted,Shrublands and savannas,0,0,1.0,54
+predicted,Shrublands and savannas,1,1,0.9025240259595513,54
+predicted,Shrublands and savannas,2,2,0.6808016331226923,54
+predicted,Shrublands and savannas,3,3-4,0.5672867930480656,54
+predicted,Shrublands and savannas,4,5-7,0.47411870950105545,54
+predicted,Shrublands and savannas,5,8-14,0.360634181162415,53
+predicted,Shrublands and savannas,6,15-30,0.31348992332056946,48
+predicted,Grasslands,0,0,1.0,95
+predicted,Grasslands,1,1,0.9087138640499144,94
+predicted,Grasslands,2,2,0.7506170401816569,93
+predicted,Grasslands,3,3-4,0.642269143665787,94
+predicted,Grasslands,4,5-7,0.5584371161590248,95
+predicted,Grasslands,5,8-14,0.48324817014224564,93
+predicted,Grasslands,6,15-30,0.3766154612035681,74
+predicted,Croplands,0,0,1.0,74
+predicted,Croplands,1,1,0.9339948982895052,74
+predicted,Croplands,2,2,0.7514632685776519,74
+predicted,Croplands,3,3-4,0.6369050722876846,74
+predicted,Croplands,4,5-7,0.5525739533901126,74
+predicted,Croplands,5,8-14,0.47400158879179605,73
+predicted,Croplands,6,15-30,0.4263515515473941,70
+predicted,Wetlands,0,0,1.0,64
+predicted,Wetlands,1,1,0.9487065915164061,62
+predicted,Wetlands,2,2,0.7976601176651844,62
+predicted,Wetlands,3,3-4,0.7040464547677261,63
+predicted,Wetlands,4,5-7,0.6493504604646578,62
+predicted,Wetlands,5,8-14,0.6281103324117535,59
+predicted,Wetlands,6,15-30,0.6091805576412874,49
+inverted_from_observations,Forests,0,0,1.0,181
+inverted_from_observations,Forests,1,1,0.9083927857830376,180
+inverted_from_observations,Forests,2,2,0.716715025168265,180
+inverted_from_observations,Forests,3,3-4,0.6207338053129867,180
+inverted_from_observations,Forests,4,5-7,0.5655821599914194,179
+inverted_from_observations,Forests,5,8-14,0.5049336141939695,177
+inverted_from_observations,Forests,6,15-30,0.41854473628131383,153
+inverted_from_observations,Shrublands and savannas,0,0,1.0,54
+inverted_from_observations,Shrublands and savannas,1,1,0.8881454891661756,54
+inverted_from_observations,Shrublands and savannas,2,2,0.683278278878155,54
+inverted_from_observations,Shrublands and savannas,3,3-4,0.5544342624917636,54
+inverted_from_observations,Shrublands and savannas,4,5-7,0.44691343947431716,54
+inverted_from_observations,Shrublands and savannas,5,8-14,0.3507975735688833,53
+inverted_from_observations,Shrublands and savannas,6,15-30,0.2677963582624615,48
+inverted_from_observations,Grasslands,0,0,1.0,94
+inverted_from_observations,Grasslands,1,1,0.9488440679152312,94
+inverted_from_observations,Grasslands,2,2,0.7635943088854905,92
+inverted_from_observations,Grasslands,3,3-4,0.6914893959342898,94
+inverted_from_observations,Grasslands,4,5-7,0.5754030312206094,93
+inverted_from_observations,Grasslands,5,8-14,0.4976714294855221,91
+inverted_from_observations,Grasslands,6,15-30,0.407626558483046,73
+inverted_from_observations,Croplands,0,0,1.0,74
+inverted_from_observations,Croplands,1,1,1.0071852358255278,73
+inverted_from_observations,Croplands,2,2,0.7720606305289339,72
+inverted_from_observations,Croplands,3,3-4,0.6602895059703651,74
+inverted_from_observations,Croplands,4,5-7,0.5771419175686634,74
+inverted_from_observations,Croplands,5,8-14,0.47954539645611627,73
+inverted_from_observations,Croplands,6,15-30,0.4056970368496561,68
+inverted_from_observations,Wetlands,0,0,1.0,64
+inverted_from_observations,Wetlands,1,1,0.9285721289489339,62
+inverted_from_observations,Wetlands,2,2,0.8166763674801354,62
+inverted_from_observations,Wetlands,3,3-4,0.7469131775160794,62
+inverted_from_observations,Wetlands,4,5-7,0.7391863558244259,61
+inverted_from_observations,Wetlands,5,8-14,0.7028270367614335,58
+inverted_from_observations,Wetlands,6,15-30,0.7035012207662648,48
