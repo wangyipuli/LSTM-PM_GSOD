@@ -6,6 +6,8 @@ This repository contains the model code and the figure code and source data of
 
 LSTM-PM is a long short-term memory network with a Penman–Monteith output layer. It is trained and evaluated with eddy covariance observations at 581 FLUXNET flux towers in a spatial cross-validation. The production model, trained at 523 of these towers and validated at the other 58, is applied to 4,895 weather stations of the Global Surface Summary of the Day (GSOD). The result is a record of daily latent heat flux (LE) at these stations from 2000 to 2025, together with the available energy (*A*<sub>e</sub>), the aerodynamic conductance (*g*<sub>a</sub>) and the surface conductance (*g*<sub>s</sub>).
 
+The dataset is archived on Zenodo at https://zenodo.org/records/25402369.
+
 ## Contents
 
 | Path | Content |
@@ -207,7 +209,7 @@ The code and data are provided "as is", without warranty of any kind. The LE val
 
 ## Citation
 
-If you use the code or the data, please cite the paper given at the top of this page.
+If you use the code or the data, please cite the paper given at the top of this page. If you use the dataset, please also cite its Zenodo record, https://zenodo.org/records/25402369.
 
 ## Contact
 
