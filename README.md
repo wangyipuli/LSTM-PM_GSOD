@@ -2,7 +2,7 @@
 
 This repository contains the model code and the figure code and source data of
 
-> Li, W., Lei, X., & Song, Y. Leveraging Widely Distributed Meteorological Stations to Estimate Evapotranspiration Using Physics-Informed Deep Learning. Manuscript in preparation.
+> Li, W., Lei, X., Song, Y., & Gao, L. Leveraging Widely Distributed Meteorological Stations to Estimate Evapotranspiration Using Physics-Informed Deep Learning. Manuscript in preparation.
 
 LSTM-PM is a long short-term memory network with a Penman–Monteith output layer. It is trained and evaluated with eddy covariance observations at 581 FLUXNET flux towers in a spatial cross-validation. The production model, trained at 523 of these towers and validated at the other 58, is applied to 4,895 weather stations of the Global Surface Summary of the Day (GSOD). The result is a record of daily latent heat flux (LE) at these stations from 2000 to 2025, together with the available energy (*A*<sub>e</sub>), the aerodynamic conductance (*g*<sub>a</sub>) and the surface conductance (*g*<sub>s</sub>).
 
